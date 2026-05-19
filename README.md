@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Lucky</h1>
 <h3 align="center">A lucky girl!</h3>
 
-- 📫 How to reach me **zhangc74@usc.edu*
+- 📫 How to reach me *zhangc74@usc.edu*
 <p align="left">
 </p>
 
